@@ -1,0 +1,66 @@
+<!DOCTYPE html> <!-- verção do HTML que está sendo usada -->
+<!-- vresão 5 do HTML (mais moderna) -->
+
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8"> <!-- padrão de caracteres -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <title>DevClub - Gerador de IA</title>
+    <!--relantionship (relacionamento) -->
+    <!--CSS - Cascading StyleSheet (folha de estilo ) -->
+    <!--(href) referencia - onde ? quem ? Ele precisa que informe qual variavel vai ser colocado dentro das  "" -->
+
+</head>
+
+
+<body>
+
+
+    <h1>
+        CSS Gerador <span> com IA </span>⚡
+    </h1>
+    <!-- titulo (hedline)
+ h1 -titulo mais importante do site 
+ h2 -titulo menos importante 
+ h3 -e assim vai-->
+    <p>
+        Descreva o que você imagina e veja a mágica acontecer
+    </p>
+
+    <!--(textarea) area do texto -->
+    <textarea rows="3" class="caixa-texto" placeholder="Ex : bola vermelha"></textarea>
+
+    <button class="botao-gerar"> Gerar Codígo⚡</button>
+    <!--source (origem)-->
+
+    <div class="resultado">
+
+        <div>
+            <h2>Código</h2>
+            <p class="bloco-codigo"></p>
+        </div>
+
+        <div>
+            <h2>Preview</h2>
+            <iframe class="resultado-codigo"></iframe>
+        </div>
+
+
+    </div>
+
+</body>
+
+<script src="scripts.js">
+
+</script>
+
+</html>
